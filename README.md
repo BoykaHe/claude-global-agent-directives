@@ -33,15 +33,12 @@ This file is version-controlled. Check the commit history for change log. Curren
 
 ## Attribution
 
-This work incorporates ideas from:
+This repository contains an adapted and expanded version of a global `CLAUDE.md` for technical-sharing purposes.
 
-- [iamfakeguru/claude-md](https://github.com/iamfakeguru/claude-md) — reverse-engineered Claude Code internals and safeguard directives
-- [instructkr/claude-code](https://github.com/instructkr/claude-code) — leaked Claude Code CLI source analysis
-- GPT 5.4 and Gemini 3.1 Pro — cross-model review and conservative-mode principles
+Its primary inspiration and reference point is [`iamfakeguru/claude-md`](https://github.com/iamfakeguru/claude-md), whose ideas on Claude Code safeguards, context handling, and operational discipline informed part of this work.
 
-Refined by [@BoykaHe](https://github.com/BoykaHe) for multi-AI-agent engineering workflows.
+This version was reorganised, refined, and extended by [@BoykaHe](https://github.com/BoykaHe) for multi-AI-agent engineering workflows.
 
 ## Licence
 
-MIT
-EOF
+This repository is distributed under the MIT License. See [LICENSE](./LICENSE).
